@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <path d="M0 0h800v560H0z"/>
+  <path fill="#72E0FFFF" d="M0 0h800v560H0z"/>
+  <path fill="#FFE1EFFF" d="M0 80h800v400H0z"/>
+  <path fill="#FFB4D6FF" d="M0 160h800v240H0z"/>
+  <path fill="#FF8DBFFF" d="M0 240h800v80H0z"/>
+</svg>
